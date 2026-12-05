@@ -49,6 +49,8 @@ Host github.com
 
 # Forgejo git
 Host git.tacomafia.net
+    # Prefer ML-KEM where available and keep P-384 for older OpenSSH.
+    KexAlgorithms -sntrup*,curve25519-*,ecdh-sha2-nistp256,ecdh-sha2-nistp521,diffie-hellman-*
     IdentityFile ~/.ssh/id_ed25519
     IdentitiesOnly yes
     KbdInteractiveAuthentication no
