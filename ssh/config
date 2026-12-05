@@ -16,6 +16,7 @@ Host htpc htpc? kvm wap wap? sw-16
 
 # Trusted Linux hosts
 Host syntax syntax.tacomafia.net syntax.l.tacomafia.net gateway gateway.tacomafia.net gateway.*.tacomafia.net oci oci.tacomafia.net oci.vpn.tacomafia.net 192.168.1.30 192.168.?.1 192.168.6.6
+    KexAlgorithms -curve25519-*,ecdh-sha2-nistp256,ecdh-sha2-nistp521,diffie-hellman-group-exchange-*,diffie-hellman-group14-*
     AddKeysToAgent yes
     ForwardAgent yes
     KbdInteractiveAuthentication no
