@@ -88,3 +88,17 @@ do-updates.sh [--limit HOSTS] [--tags TAGS] [--diff]
 
 Override `INFRA_DIR`, `PLAYBOOK`, `TAGS`, `LIMIT`, or `DIFF` through the
 environment when needed.
+
+
+### SSH agent forwarding
+
+The portable SSH config disables automatic forwarding. On a workstation
+using Dotbot, add this to `~/.ssh/config.d/10-workstation.conf` to forward to
+Syntax automatically:
+
+```sshconfig
+Host syntax syntax.tacomafia.net syntax.l.tacomafia.net 192.168.1.30
+    ForwardAgent yes
+```
+
+For a one-off session, use `ssh -A -S none <host>`.
