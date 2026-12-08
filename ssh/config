@@ -1,6 +1,10 @@
 # Include drop-in configs
 Include ~/.ssh/config.d/*.conf
 
+# Automatic agent forwarding
+Host syntax syntax.tacomafia.net syntax.l.tacomafia.net 192.168.1.30 gateway gateway.tacomafia.net gateway.l.tacomafia.net 192.168.1.1 oci oci.tacomafia.net oci.vpn.tacomafia.net 192.168.6.6
+    ForwardAgent yes
+
 # Hostname aliases
 Host syntax
     HostName syntax.tacomafia.net
